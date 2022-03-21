@@ -11,6 +11,7 @@ Finished: 18-01-22, 5:30 EST
 Student repository and student wiki has been set up on github and links have been added to the main page. Docker has been installed successfully.
 ## 1.4 Conclusions
 Account Set up has been finished.
+
 ### Data Cleaning
 ## 2.1 Objective
 The major objective of this assignment was to identify the best dataset that meet the all stated requirements: (1) Be a (bulk) RNA-seq experiment (not microarray or single cell RNA-seq) that was run on human cells, (2) Contain the processed raw data available as counts, (3) Have a publication associated with it Have complete coverage, and (4) Be of high quality (i.e. contain many replicates, was conducted on mature platforms, and is fairly recent) The selected dataset is extracted from the publication entitled “Alveolitis in severe SARS-CoV-2 pneumonia is driven by self-sustaining circuits between infected alveolar macrophages and T cells, with GSE code of GSE155249”
