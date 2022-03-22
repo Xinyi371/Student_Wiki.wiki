@@ -40,6 +40,5 @@ WikiPathways: 27
 Yes, it did.
 
 ## Which of the 4 ovarian cancer expression subtypes do you think this list represents?
-
-
+Immunoreactive, differentiated, mesenchymal, and proliferative.
 
